@@ -1,0 +1,71 @@
+{
+  "version": "0.2.1",
+  "base_version": "0.2.0",
+  "base_version_doi": "10.5281/zenodo.24404854",
+  "base_archive_sha256": "80bcdf1237d9247aa572f85605a4abce3360a40be9180135625cac8f76c79588",
+  "concept_doi": "10.5281/zenodo.24404798",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI inspection of the listed image regions with prior proposals visible. No new whole-volume review, human verification or expert review.",
+  "position_convention": "Zero-based Unicode codepoint spans in the full JSON text string, end excluded. JSON arrays are zero-based. Unprefixed and result_ fields give previous and current positions respectively. Each bbox is an approximate column region [left,top,right,bottom] in pixels from the top left at image_size. image_sha256 refers to the inspected page raster. base_image_sha256 identifies the corresponding scan in the previous edition. Renditions of the same page can have different hashes.",
+  "entries": [
+    {
+      "id": "E01",
+      "unit": "f10-r-c03",
+      "json_path": "pages[9].sides[0].columns[2].text",
+      "start": 3,
+      "end": 4,
+      "before": "□",
+      "after": "司",
+      "result_unit": "f10-r-c03",
+      "result_json_path": "pages[9].sides[0].columns[2].text",
+      "result_start": 3,
+      "result_end": 4,
+      "candidate": "司",
+      "decision": "補讀",
+      "reason": "「正」與「妹」間有外折鉤和內部短橫折筆，暫題「司」，人名仍待核。",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/100242589/v4/KEIO/KEIO-00146/KEIO-00146-00009.tif/full/full/0/default.jpg",
+      "image_sha256": "e721f6c9bca695ecf922d02f42ef94468d94ecd5aa1b686fdcee5e356b475c6f",
+      "base_image_sha256": "fafdc11234f8fe7683eaa7dc1210313c9655be08dd9c05b46968b4931537fb81",
+      "image_size": [
+        5760,
+        3840
+      ],
+      "bbox": [
+        3982,
+        872,
+        4143,
+        3344
+      ]
+    },
+    {
+      "id": "E02",
+      "unit": "f10-r-c10",
+      "json_path": "pages[9].sides[0].columns[9].text",
+      "start": 5,
+      "end": 6,
+      "before": "廃",
+      "after": "廢",
+      "result_unit": "f10-r-c10",
+      "result_json_path": "pages[9].sides[0].columns[9].text",
+      "result_start": 5,
+      "result_end": 6,
+      "candidate": "廢",
+      "decision": "採改",
+      "reason": "「藥」上一字广內見發形，左下弓形與右側分筆可辨，取「廢」。",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/100242589/v4/KEIO/KEIO-00146/KEIO-00146-00009.tif/full/full/0/default.jpg",
+      "image_sha256": "e721f6c9bca695ecf922d02f42ef94468d94ecd5aa1b686fdcee5e356b475c6f",
+      "base_image_sha256": "fafdc11234f8fe7683eaa7dc1210313c9655be08dd9c05b46968b4931537fb81",
+      "image_size": [
+        5760,
+        3840
+      ],
+      "bbox": [
+        2856,
+        872,
+        3017,
+        3344
+      ]
+    }
+  ],
+  "retained": []
+}
